@@ -7,7 +7,8 @@ from sklearn.preprocessing import LabelEncoder
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
-wandb.login(key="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")
+# Uses the WANDB_API_KEY environment variable, or a saved `wandb login`
+wandb.login()
 wandb.init(project="actuator-predictive-maintenance", name="ensemble-run-1")
 
 url = "https://archive.ics.uci.edu/ml/machine-learning-databases/00601/ai4i2020.csv"
